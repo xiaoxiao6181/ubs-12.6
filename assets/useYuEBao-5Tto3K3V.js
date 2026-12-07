@@ -1,1 +1,0 @@
-import{n as e,r as o,Q as s}from"./index-D3YP04UX.js";const d=e("YuEBao",()=>{const t=o(void 0);return{data:s({get:()=>t.value,set:a=>{t.value=a}}),_data:t}},{persist:!0});export{d as u};
